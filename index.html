@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Hamza SADIK</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Checkbox : thème dark/light -->
+  <input type="checkbox" id="theme-toggle" class="theme-checkbox" />
+
+  <!-- Checkbox : menu hamburger mobile  -->
+  <input type="checkbox" id="nav-toggle" class="nav-checkbox" />
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#hero" class="nav__logo">Hamza<span>.</span>dev</a>
+
+      <label for="nav-toggle" class="nav__hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav__links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#testimonials">Témoignages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <label for="theme-toggle" class="theme-btn" title="Changer de thème">
+        <span class="theme-btn__icon theme-btn__sun">☀</span>
+        <span class="theme-btn__icon theme-btn__moon">☾</span>
+      </label>
+    </nav>
+  </header>
+  <!-- ========== /HEADER ========== -->
+
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero__content">
+      <p class="hero__greeting">Bonjour, je suis</p>
+      <h1 class="hero__name">Hamza SADIK</h1>
+      <h2 class="hero__title">Étudiant en <span class="hero__highlight">Cybersécurité</span></h2>
+      <p class="hero__desc">
+        Passionné par la sécurité informatique, les réseaux et la protection des systèmes.<br>
+        En formation d'ingénieur, à la recherche de défis techniques.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn--outline">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__avatar">
+        <div class="hero__avatar-ring"></div>
+        <div class="hero__avatar-inner">HS</div>
+      </div>
+      <div class="hero__blob"></div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Défiler</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </section>
+  <!-- ========== /HERO ========== -->
+
+
+  <!-- ========== À PROPOS ========== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section__title">À <span>propos</span></h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Étudiant en <strong>formation d'ingénieur en cybersécurité</strong>, je me spécialise
+            dans la sécurité des réseaux, les tests d'intrusion et la protection des systèmes d'information.
+          </p>
+          <p>
+            Passionné par les CTF, l'analyse de vulnérabilités et le développement d'outils de sécurité.
+            Toujours en veille sur les nouvelles menaces et techniques défensives.
+          </p>
+          <ul class="about__facts">
+            <li>📍 Mohammedia, Maroc</li>
+            <li>🎓 Formation d'ingénieur en cours</li>
+            <li>💼 Open to work</li>
+          </ul>
+        </div>
+        <div class="about__stats">
+          <div class="stat-card">
+            <span class="stat-card__number">3+</span>
+            <span class="stat-card__label">Années d'exp.</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">24</span>
+            <span class="stat-card__label">Projets livrés</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">12</span>
+            <span class="stat-card__label">Clients satisfaits</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">∞</span>
+            <span class="stat-card__label">Café consommé</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ========== /À PROPOS ========== -->
+
+
+  <!-- ========== COMPÉTENCES ========== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section__title">Compé<span>tences</span></h2>
+      <div class="skills__grid">
+
+        <div class="skill-category">
+          <h3 class="skill-category__title">Front-End</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-item__name">HTML5</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-95"></div>
+              </div>
+              <span class="skill-item__pct">95%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">CSS3</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-90"></div>
+              </div>
+              <span class="skill-item__pct">90%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">JavaScript</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-78"></div>
+              </div>
+              <span class="skill-item__pct">78%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">React</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-70"></div>
+              </div>
+              <span class="skill-item__pct">70%</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-category__title">Outils & Design</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-item__name">Figma</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-80"></div>
+              </div>
+              <span class="skill-item__pct">80%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Git / GitHub</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-85"></div>
+              </div>
+              <span class="skill-item__pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Sass / SCSS</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-72"></div>
+              </div>
+              <span class="skill-item__pct">72%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-item__name">Webpack</span>
+              <div class="skill-item__bar">
+                <div class="skill-item__fill fill-60"></div>
+              </div>
+              <span class="skill-item__pct">60%</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-category skill-category--tags">
+          <h3 class="skill-category__title">Concepts CSS maîtrisés</h3>
+          <div class="tags">
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">Variables CSS</span>
+            <span class="tag">Animations</span>
+            <span class="tag">Responsive</span>
+            <span class="tag">Pseudo-classes</span>
+            <span class="tag">Box Model</span>
+            <span class="tag">Spécificité</span>
+            <span class="tag">Transitions</span>
+            <span class="tag">Keyframes</span>
+            <span class="tag">Grid Areas</span>
+            <span class="tag">Mobile-first</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ========== /COMPÉTENCES ========== -->
+
+
+  <!-- ========== PROJETS ========== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section__title">Mes <span>projets</span></h2>
+
+      <div class="filter-bar">
+        <input type="radio" name="filter" id="f-all" class="filter-radio" checked />
+        <label for="f-all" class="filter-label">Tous</label>
+        <input type="radio" name="filter" id="f-web" class="filter-radio" />
+        <label for="f-web" class="filter-label">Web</label>
+        <input type="radio" name="filter" id="f-ui" class="filter-radio" />
+        <label for="f-ui" class="filter-label">UI/UX</label>
+      </div>
+
+      <div class="projects__grid">
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--1">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Voir le projet →</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web</span>
+            <h3>E-Commerce Fashion</h3>
+            <p>Boutique responsive avec panier, filtres et animations CSS.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--2">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Voir le projet →</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">UI/UX</span>
+            <h3>Dashboard Analytics</h3>
+            <p>Interface admin avec CSS Grid template areas et graphiques.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--3">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Voir le projet →</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web</span>
+            <h3>Landing Page SaaS</h3>
+            <p>Page de vente avec hero animé, features et testimonials.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--4">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Voir le projet →</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">UI/UX</span>
+            <h3>App Météo</h3>
+            <p>Interface météo avec thème sombre et transitions fluides.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--5">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Voir le projet →</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Web</span>
+            <h3>Blog Minimaliste</h3>
+            <p>Blog avec variables CSS, mode clair/sombre et typographie soignée.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__img project-card__img--6">
+            <div class="project-card__overlay">
+              <a href="#" class="btn btn--sm">Voir le projet →</a>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">UI/UX</span>
+            <h3>Galerie Portfolio</h3>
+            <p>Galerie photo avec Grid auto-fit et effets hover CSS.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <!-- ========== /PROJETS ========== -->
+
+
+  <!-- ========== TÉMOIGNAGES ========== -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <h2 class="section__title">Témoi<span>gnages</span></h2>
+      <div class="testimonials__grid">
+
+        <blockquote class="testimonial">
+          <p class="testimonial__text">
+            "Hamza a livré un travail exceptionnel. L'interface est fluide, le code propre,
+            et il a respecté toutes les contraintes du cahier des charges."
+          </p>
+          <footer class="testimonial__author">
+            <div class="testimonial__avatar">SM</div>
+            <div>
+              <strong>Sophie Martin</strong>
+              <span>CEO, StartupXYZ</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p class="testimonial__text">
+            "Excellent développeur front-end, très à l'écoute. Il a transformé nos maquettes
+            Figma en un site pixel-perfect en un temps record."
+          </p>
+          <footer class="testimonial__author">
+            <div class="testimonial__avatar">LB</div>
+            <div>
+              <strong>Luc Bernard</strong>
+              <span>CTO, DigitalCraft</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial">
+          <p class="testimonial__text">
+            "Je recommande vivement Hamza. Son sens du détail et sa maîtrise CSS sont
+            impressionnants. Notre taux de conversion a augmenté de 30% après la refonte."
+          </p>
+          <footer class="testimonial__author">
+            <div class="testimonial__avatar">EP</div>
+            <div>
+              <strong>Emma Petit</strong>
+              <span>Marketing Director, E-Shop</span>
+            </div>
+          </footer>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+  <!-- ========== /TÉMOIGNAGES ========== -->
+
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section__title">Me <span>contacter</span></h2>
+      <div class="contact__layout">
+
+        <div class="contact__info">
+          <h3>Parlons de votre projet</h3>
+          <p>Disponible pour des missions freelance ou un poste en CDI. Réponse sous 24h.</p>
+          <ul class="contact__links">
+            <li>
+              <span class="contact__icon">✉</span>
+              <a href="mailto:hamza@exemple.ma">hamza@exemple.ma</a>
+            </li>
+            <li>
+              <span class="contact__icon">📞</span>
+              <span>+212 6 XX XX XX XX</span>
+            </li>
+            <li>
+              <span class="contact__icon">💼</span>
+              <a href="#">linkedin.com/in/hamzasadik</a>
+            </li>
+            <li>
+              <span class="contact__icon">🐙</span>
+              <a href="#">github.com/hamzasadik</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" novalidate>
+          <div class="form-group">
+            <label for="name">Nom complet <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Hamza SADIK" required minlength="2" />
+            <span class="form-group__hint">Au moins 2 caractères</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Adresse email <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="hamza@exemple.ma" required />
+            <span class="form-group__hint">Format valide requis</span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <select id="subject" name="subject">
+              <option value="">-- Choisir un sujet --</option>
+              <option value="freelance">Mission freelance</option>
+              <option value="cdi">Offre CDI</option>
+              <option value="collab">Collaboration</option>
+              <option value="other">Autre</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required
+              minlength="20"></textarea>
+            <span class="form-group__hint">Au moins 20 caractères</span>
+          </div>
+
+          <div class="form-group form-group--checkbox">
+            <input type="checkbox" id="privacy" name="privacy" required />
+            <label for="privacy">
+              J'accepte la <a href="#">politique de confidentialité</a> <span class="required">*</span>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            Envoyer le message
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+  <!-- ========== /CONTACT ========== -->
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="nav__logo">Hamza<span>.</span>dev</span>
+          <p>Étudiant ingénieur passionné par la cybersécurité.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hamza@exemple.ma">hamza@exemple.ma</a></li>
+            <li><a href="#">linkedin.com/in/hamzasadik</a></li>
+            <li><a href="#">github.com/hamzasadik</a></li>
+            <li><a href="#contact">Me contacter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Hamza SADIK</p>
+        <a href="#hero" class="back-to-top" aria-label="Retour en haut">↑</a>
+      </div>
+    </div>
+  </footer>
+  <!-- ========== /FOOTER ========== -->
+
+</body>
+
+</html>
